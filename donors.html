@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donor Directory | Open Pathways Ghana</title>
+  <meta name="description" content="Disability inclusion in Ghana: access to education and work for persons with disabilities.">
+  <link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <!-- ===== NAVIGATION (repeated on every page) ===== -->
+  <header class="header">
+    <div class="container nav-bar">
+          <div style = "display:flex;">
+      <div class="logo" style="margin-right: 10px;"> 
+         <img src="images/logo-mark.svg" alt="" width="40" height="40"></div>
+         <div style = "font-size: large; font-weight: 700;">Voice Of Ability Hub</div>
+         </div>
+      <button class="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="menu" id="menu" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="challenge.html">The Challenge</a>
+        <a href="donors.html" class="active" aria-current="page">Donor Directory</a>
+        <a href="organisation.html">Featured Organisation</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="sources.html">Sources</a>
+        <button class="text-size" type="button" aria-pressed="false">Larger text</button>
+      </nav>
+    </div>
+    <div class="stripe"></div>
+  </header>
+
+  <main id="content">
+    <!-- ===== PAGE BANNER ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Donor Directory</p>
+          <h1>Find support for inclusive education and work</h1>
+          <p>Donors are grouped into three categories. Some focus on disability; others are general funders where a disability inclusion project may fit. Always confirm eligibility and deadlines.</p>
+        </div>
+        <img class="hero-image" src="images/partnership.svg" alt="A woman using a wheelchair shakes hands with a funding partner" width="640" height="440">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- ===== SEARCH AND FILTERS ===== -->
+        <form class="filters card" id="filters">
+          <label>Search by name <input type="search" id="search-name"></label>
+          <label>Search by funding priority <input type="search" id="search-priority"></label>
+          <label>Category <select id="filter-category"><option value="">All categories</option></select></label>
+          <label>Geographic coverage <select id="filter-coverage"><option value="">All areas</option></select></label>
+          <label>Funding type <select id="filter-type"><option value="">All types</option></select></label>
+          <label>Sort <select id="sort"><option value="az">Name A to Z</option><option value="za">Name Z to A</option></select></label>
+          <button type="reset" class="btn">Clear filters</button>
+        </form>
+        <p id="count" aria-live="polite"></p>
+        <!-- Donor cards are created from js/donors.js -->
+        <div id="donor-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (repeated on every page) ===== -->
+  <footer class="footer">
+    <div class="stripe"></div>
+    <div class="container grid">
+      <div>
+        <img src="images/logo-mark.svg" alt="" width="52" height="52">
+        <h3>Voice Of Ability Hub</h3>
+        <p>Information on access to education and work for persons with disabilities in Ghana, and on funders who may support that work.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Quick links</h3>
+        <a href="index.html">Home</a>
+        <a href="challenge.html">The Challenge</a>
+        <a href="donors.html">Donor Directory</a>
+        <a href="organisation.html">Featured Organisation</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="sources.html">Sources</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>[Add your email]<br>[Add your phone number]<br>[Add social media links]</p>
+      </div>
+    </div>
+    <p class="container copyright">&copy; 2026 Voice Of Ability Hub. Confirm figures and funding terms with the original sources.</p>
+  </footer>
+  <script src="js/donors.js"></script>
+  <script src="js/directory.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
